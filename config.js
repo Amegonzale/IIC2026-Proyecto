@@ -3,7 +3,7 @@ Protobject.initialize([
     { 
         name: "Lamp",
         page: "lamp.html",
-        debug: "local",
+        debug: "remote",
     },
     { 
         name: "Map",

@@ -20,10 +20,10 @@ const loop = new Tone.Loop(time => {
     // console.log(time);
     shot.start(0);
     Protobject.Core.send(true).to("lamp.html");
-    // console.log("SENDEDDDD");
+    console.log("SENDEDDDD");
     setTimeout(() => {
         Protobject.Core.send(false).to("lamp.html");
-        // console.log("STOPED");
+        console.log("STOPPED");
     }, 300);
 }, "1n").start(0);
 
